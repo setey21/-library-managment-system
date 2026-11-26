@@ -1,0 +1,153 @@
+@media (max-width: 640px) {
+  .phase-shell {
+    align-items: start;
+  }
+
+  .phase-card {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 960px) {
+  .app-shell,
+  .sidebar-collapsed {
+    --sidebar-width: 248px;
+  }
+
+  .sidebar {
+    width: var(--sidebar-width);
+    transform: translateX(-100%);
+    box-shadow: 12px 0 32px rgba(15, 23, 42, 0.14);
+  }
+
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close {
+    display: grid;
+  }
+
+  .sidebar-collapsed .brand-copy,
+  .sidebar-collapsed .nav-link span,
+  .sidebar-collapsed .system-status span:last-child {
+    display: initial;
+  }
+
+  .sidebar-collapsed .sidebar-brand,
+  .sidebar-collapsed .nav-link {
+    justify-content: initial;
+    padding-inline: 20px;
+  }
+
+  .app-main,
+  .sidebar-collapsed .app-main {
+    margin-left: 0;
+  }
+
+  .sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 25;
+    display: block;
+    border: 0;
+    background: rgba(15, 23, 42, 0.38);
+  }
+
+  .top-header {
+    padding-inline: 16px;
+  }
+
+  .page-content {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 680px) {
+  .global-search {
+    width: 40px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .global-search input,
+  .global-search kbd,
+  .profile-copy,
+  .profile-button > svg,
+  .breadcrumbs button {
+    display: none;
+  }
+
+  .top-header {
+    gap: 8px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .breadcrumbs {
+    max-width: 150px;
+  }
+
+  .notification-popover {
+    position: fixed;
+    top: 68px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+  }
+}
+
+@media (max-width: 1180px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-grid,
+  .lower-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card {
+    min-height: 270px;
+  }
+}
+
+@media (max-width: 680px) {
+  .dashboard-heading,
+  .module-header {
+    align-items: flex-start;
+  }
+
+  .dashboard-heading .primary-button span,
+  .module-header .primary-button span {
+    display: none;
+  }
+
+  .dashboard-heading .primary-button,
+  .module-header .primary-button {
+    width: 42px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .stats-grid,
+  .alert-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    min-height: 112px;
+  }
+
+  .pie-layout {
+    grid-template-columns: 130px 1fr;
+  }
+
+  .module-placeholder {
+    min-height: 320px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
